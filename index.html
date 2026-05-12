@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+<div class="bg-code"></div>
+
+<div class="navbar">
+  <div class="nav-links">
+    <a href="#about" data-en="About" data-fr="À propos"></a>
+    <a href="#projects" data-en="Projects" data-fr="Projets"></a>
+    <a href="#skills" data-en="Skills" data-fr="Compétences"></a>
+    <a href="#contact" data-en="Contact" data-fr="Contact"></a>
+  </div>
+
+  <div class="lang-switch">
+
+    <button onclick="setLang('en')" id="btn-en">EN</button>
+    <button onclick="setLang('fr')" id="btn-fr">FR</button>
+
+  </div>
+</div>  
+
+<button id="theme-toggle">🌙</button>
+
+  <!-- HEADER -->
+  <section class="hero-section">
+    <header class="hero-card">
+      <h1 data-en="Lkhagva BATTULGA" data-fr="Lkhagva BATTULGA"></h1>
+
+      <p class="typing-text"></p>
+
+    </header>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2 data-en="About Me" data-fr="À propos de moi"></h2>
+
+    <div class="card">
+
+      <p
+        data-en="I graduated from Peter the Great St. Petersburg Polytechnic University in Russia with a degree in Software and Automation Systems. I previously worked in Mongolia as a 1C Enterprise system developer. Currently, I am studying Application Design and Development at Zone 01 Rouen Normandie. I am passionate about full-stack development and continuously improving my skills in modern technologies."
+        
+        data-fr="J’ai obtenu mon diplôme à l’Université polytechnique Pierre-le-Grand de Saint-Pétersbourg en Russie, spécialisée en logiciels et systèmes d’automatisation. J’ai travaillé en Mongolie en tant que développeur du système 1C Enterprise. Actuellement, je suis en formation de concepteur développeur d’applications à Zone 01 Rouen Normandie. Je suis passionné par le développement full-stack et j’améliore continuellement mes compétences dans les technologies modernes.">
+      </p>
+
+      <div class="about-links">
+
+        <a href="https://english.spbstu.ru/"
+          target="_blank"
+          class="about-link">
+          🎓 SPbPU
+        </a>
+
+        <a href="https://1c-dn.com/1c_enterprise/"
+          target="_blank"
+          class="about-link">
+          💼 1C Enterprise
+        </a>
+
+        <a href="https://zone01rouennormandie.org/formation-developpeur/"
+          target="_blank"
+          class="about-link">
+          🏫 Zone01 Rouen
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2 data-en="Projects" data-fr="Projets"></h2>
+
+    <div class="card">
+
+    <div class="project-title">Lem-in</div>
+
+      <p
+        data-en="Ant Colony Pathfinding Simulator (Go). A graph-based program that finds optimal paths and simulates ant movement between start and end rooms."
+        data-fr="Simulateur de cheminement de colonies de fourmis (Go). Programme basé sur les graphes qui trouve les chemins optimaux et simule le déplacement des fourmis.">
+      </p>
+
+      <div class="tech">
+        <span>Golang</span>
+        <span>Graph algorithms</span>
+        <span>File parsing</span>
+      </div>
+
+      <p
+        data-en="What I learned: REST API design and system architecture."
+        data-fr="Ce que j’ai appris : conception d’API REST et architecture système.">
+      </p>
+
+      <div class="buttons">
+        <a href="https://github.com/Lkhagva27/lem-in" class="code"
+           data-en="GitHub" data-fr="GitHub"></a>
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <div class="project-title">Forum</div>
+
+      <p
+        data-en="Web forum application built with Go and SQLite. Users can create posts, comment, and interact through likes and dislikes."
+        data-fr="Application de forum web développée avec Go et SQLite. Les utilisateurs peuvent créer des publications, commenter et interagir avec des likes et dislikes.">
+      </p>
+
+      <div class="tech">
+        <span>Golang</span>
+        <span>SQLite</span>
+        <span>Docker</span>
+      </div>
+
+      <p
+        data-en="What I learned: authentication, session management, database design, and Docker."
+        data-fr="Ce que j’ai appris : authentification, gestion des sessions, conception de base de données et Docker.">
+      </p>
+
+      <div class="buttons">
+        <a href="https://zone01normandie.org/git/lbattulg/forum"
+          class="code"
+          data-en="Gitea"
+          data-fr="Gitea"></a>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SKILLS -->
+  <!-- <section id="skills">
+    <h2 data-en="Skills" data-fr="Compétences"></h2>
+
+    <div class="card">
+      <div class="tech">
+        <span>Golang</span>
+        <span>JavaScript</span>
+        <span>Node.js</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>1C</span>
+      </div>
+    </div>
+  </section> -->
+
+  <section id="skills">
+    <h2 data-en="Skills" data-fr="Compétences"></h2>
+
+    <div class="skills-grid">
+
+      <!-- BACKEND -->
+      <div class="skill-card">
+        <div class="skill-header">
+          <i class="fa-solid fa-server"></i>
+          <h3>Backend</h3>
+        </div>
+
+        <div class="skill">
+          <span>Golang</span>
+          <div class="progress">
+            <div class="progress-fill" style="width: 85%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <span>Node.js</span>
+          <div class="progress">
+            <div class="progress-fill" style="width: 70%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <span>1C</span>
+          <div class="progress">
+            <div class="progress-fill" style="width: 90%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FRONTEND -->
+      <div class="skill-card">
+        <div class="skill-header">
+          <i class="fa-solid fa-code"></i>
+          <h3>Frontend</h3>
+        </div>
+
+        <div class="skill">
+          <span>HTML</span>
+          <div class="progress">
+            <div class="progress-fill" style="width: 90%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <span>CSS</span>
+          <div class="progress">
+            <div class="progress-fill" style="width: 85%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <span>JavaScript</span>
+          <div class="progress">
+            <div class="progress-fill" style="width: 70%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TOOLS -->
+      <div class="skill-card">
+        <div class="skill-header">
+          <i class="fa-solid fa-screwdriver-wrench"></i>
+          <h3>Tools</h3>
+        </div>
+
+        <div class="skill">
+          <span>Git</span>
+          <div class="progress">
+            <div class="progress-fill" style="width: 80%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <span>Docker</span>
+          <div class="progress">
+            <div class="progress-fill" style="width: 65%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <span>Linux</span>
+          <div class="progress">
+            <div class="progress-fill" style="width: 75%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DATABASE -->
+      <div class="skill-card">
+        <div class="skill-header">
+          <i class="fa-solid fa-database"></i>
+          <h3>Database</h3>
+        </div>
+
+        <div class="skill">
+          <span>SQL</span>
+          <div class="progress">
+            <div class="progress-fill" style="width: 75%"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <!-- <section id="contact">
+    <h2 data-en="Contact" data-fr="Contact"></h2>
+
+    <div class="card">
+
+      <p>
+        <span data-en="Email:" data-fr="Email :"></span>
+        <b data-en="Lkhagva27@gmail.com" data-fr="Lkhagva27@gmail.com"></b>
+      </p>
+
+      <p>
+        <span data-en="GitHub:" data-fr="GitHub :"></span>
+        <a href="https://github.com/Lkhagva27" target="_blank">
+          github.com/Lkhagva27
+        </a>
+      </p>
+
+      <p>
+        <span data-en="LinkedIn:" data-fr="LinkedIn :"></span>
+        <a href="https://www.linkedin.com/in/lkhagva-battulga-5820403b5/" target="_blank">
+          linkedin.com/in/Lkhagva
+        </a>
+      </p>
+
+    </div>
+  </section> -->
+
+  <section id="contact">
+    <h2 data-en="Contact" data-fr="Contact"></h2>
+
+    <div class="card contact-card">
+
+      <div class="contact-links">
+
+        <a href="mailto:Lkhagva27@gmail.com" class="contact-item">
+          📧 <span>Email</span>
+        </a>
+
+        <a href="https://github.com/Lkhagva27" target="_blank" class="contact-item">
+          💻 <span>GitHub</span>
+        </a>
+
+        <a href="https://www.linkedin.com/in/lkhagva-battulga-5820403b5" target="_blank" class="contact-item">
+          💼 <span>LinkedIn</span>
+        </a>
+
+      </div>
+
+      <a href="Lkhagva_CV.pdf" download class="cv-button"
+        data-en="📄 Download CV"
+        data-fr="📄 Télécharger CV">
+      </a>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Lkhagva
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
