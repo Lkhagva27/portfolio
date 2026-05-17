@@ -16,6 +16,18 @@
 
 <body>
 
+<!-- INTRO SCREEN -->
+<div id="intro-screen">
+  <div id="carousel-stage">
+    <div class="intro-card">Developer</div>
+    <div class="intro-card">Backend</div>
+    <div class="intro-card">Frontend</div>
+    <div class="intro-card">System Design</div>
+  </div>
+
+  <button id="enter-btn">ENTER</button>
+</div>  
+
 <div class="bg-code"></div>
 
 <div class="navbar">
@@ -23,6 +35,7 @@
     <a href="#about" data-en="About" data-fr="À propos"></a>
     <a href="#projects" data-en="Projects" data-fr="Projets"></a>
     <a href="#skills" data-en="Skills" data-fr="Compétences"></a>
+    <a href="#experience" data-en="Experience" data-fr="Expérience"></a>
     <a href="#contact" data-en="Contact" data-fr="Contact"></a>
   </div>
 
@@ -298,6 +311,105 @@
     </div>
   </section> -->
 
+  <section id="experience">
+    <h2 data-en="Experience" data-fr="Expérience">Experience</h2>
+
+    <div class="card experience-card">
+      <div class="timeline-item">
+
+        <div class="role-header">
+          <span class="year">2014 - 2015</span>
+          <h3
+            data-en="Developer"
+            data-fr="Développeuse">
+            Developer
+          </h3>
+        </div>
+
+        <p class="place">AsiaPharma, Mongolia</p>
+
+        <p data-en="Worked on additional developments for pharmacy and accounting systems"
+          data-fr="A travaillé sur des développements supplémentaires pour des systèmes de pharmacie et de comptabilité">
+        </p>
+
+        <div class="tech">
+          <span>1C</span>
+          <span>SQL</span>
+          <span>Automation</span>
+        </div>
+
+        <a href="https://asiapharma.mn/"
+          target="_blank" class="about-link">
+          🏢 AsiaPharma
+        </a>
+
+      </div>
+    </div>
+
+    <div class="card experience-card">
+      <div class="timeline-item">
+
+         <div class="role-header">
+          <span class="year">2015 - 2016</span>
+          <h3
+            data-en="Developer"
+            data-fr="Développeuse">
+            Developer
+          </h3>
+        </div>
+
+        <p class="place">Magna Dein Consulting, Mongolia</p>
+
+        <p data-en="Worked as an ERP system developer"
+          data-fr="A travaillé en tant que développeuse de systèmes ERP">
+        </p>
+      </div>
+    </div>
+
+    <div class="card experience-card">
+
+      <div class="timeline-item">
+        <div class="role-header">
+          <span class="year">2016 - 2019</span>
+          <h3
+            data-en="Developer"
+            data-fr="Développeuse">
+            Developer
+          </h3>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="role-header">
+          <span class="year">2019 - 2022</span>
+          <h3
+            data-en="Senior Developer"
+            data-fr="Développeuse senior">
+            Senior Developer
+          </h3>
+        </div>
+      </div>
+
+      <p class="place">1C Forus, Mongolia</p>
+
+      <p data-en="Worked on multiple company projects, including development and system integration"
+        data-fr="A travaillé sur plusieurs projets d’entreprises, en développement et intégration de systèmes">
+      </p>
+
+      <div class="tech">
+        <span>1C</span>
+        <span>SQL</span>
+        <span>System Design</span>
+      </div>
+
+      <a href="https://1cmongolia.mn/" 
+        target="_blank" class="about-link">
+        🏢 1C Forus Mongolia
+      </a>
+    </div>
+
+  </section>
+
   <section id="contact">
     <h2 data-en="Contact" data-fr="Contact"></h2>
 
@@ -306,15 +418,18 @@
       <div class="contact-links">
 
         <a href="mailto:Lkhagva27@gmail.com" class="contact-item">
-          📧 <span>Email</span>
+          <i class="fa-solid fa-envelope"></i>
+          <span>Email</span>
         </a>
 
         <a href="https://github.com/Lkhagva27" target="_blank" class="contact-item">
-          💻 <span>GitHub</span>
+          <i class="fa-brands fa-github"></i>
+          <span>GitHub</span>
         </a>
 
         <a href="https://www.linkedin.com/in/lkhagva-battulga-5820403b5" target="_blank" class="contact-item">
-          💼 <span>LinkedIn</span>
+          <i class="fa-brands fa-linkedin"></i>
+          <span>LinkedIn</span>
         </a>
 
       </div>
@@ -328,8 +443,11 @@
   </section>
 
   <footer>
-    © 2026 Lkhagva
+    <p id="footer-text"></p>
   </footer>
+
+  <!-- GSAP -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
 
   <script src="script.js"></script>
 </body>
